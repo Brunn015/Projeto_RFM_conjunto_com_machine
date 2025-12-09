@@ -1,10 +1,7 @@
-# 1. Regra Geral: Ignora todos os arquivos CSV (Para barrar o de 94MB)
 *.csv
 
-# 2. A Exceção: Permite subir APENAS o arquivo limpo (38MB é tranquilo)
 !online_retail_limpo.csv
 
-# Resto das coisas...
 env/
 __pycache__/
 
